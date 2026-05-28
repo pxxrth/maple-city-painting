@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Painters Ottawa | Maple City Painting | Free Quotes</title>
+  <meta name="description" content="Maple City Painting — Ottawa's trusted residential and commercial painting contractors. Free quotes, licensed and insured, interior and exterior. Call now." />
+  <meta name="keywords" content="painters Ottawa, painting contractors Ottawa, residential painting Ottawa, commercial painting Ottawa, interior painters Ottawa, exterior house painting Ottawa Ontario" />
+  <link rel="canonical" href="https://www.maplecitypainting.ca/" />
+  
+  <!-- Favicon Links -->
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/favicon.png" />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Maple City Painting | Ottawa Painters" />
+  <meta property="og:description" content="Professional residential and commercial painting in Ottawa. Free quotes. Licensed and insured." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.maplecitypainting.ca/" />
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Main Script (Deferred) -->
+  <script src="js/main.js" defer></script>
+  
+  <!-- LocalBusiness JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Maple City Painting",
+    "description": "Professional residential and commercial painting contractor serving Ottawa, Ontario.",
+    "telephone": "+16130000000",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ottawa",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "areaServed": ["Ottawa", "Barrhaven", "Kanata", "Nepean", "Orleans", "Gloucester", "Stittsville"],
+    "openingHours": "Mo-Sa 07:00-18:00"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       SECTION 1: NAV
+       ========================================================================== -->
+  <nav class="header-nav" id="header-nav">
+    <div class="nav-container container">
+      <!-- Logo left inside white pill -->
+      <a href="#" aria-label="Maple City Painting Home">
+        <div class="logo-pill">
+          <div class="image-fallback" style="height: 44px; width: 120px; border-radius: 99px; min-height: auto;">
+            <img class="logo-image" src="images/logo.png" alt="Maple City Painting Logo" width="120" height="44" onerror="this.style.display='none'">
+          </div>
+        </div>
+      </a>
+
+      <!-- Links center (Desktop only) -->
+      <div class="nav-menu" aria-label="Main Navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Right Contact Action (Desktop only) -->
+      <div class="nav-actions">
+        <a href="tel:+16130000000" class="nav-phone">(613) 000-0000</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Get a Free Quote</a>
+      </div>
+
+      <!-- Hamburger menu trigger (Mobile only) -->
+      <button class="menu-trigger" id="menu-trigger" aria-label="Toggle Menu" aria-controls="nav-drawer" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Overlay Menu -->
+  <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
+    <div class="drawer-links" aria-label="Mobile Navigation">
+      <a href="#services" class="drawer-link">Services</a>
+      <a href="#gallery" class="drawer-link">Gallery</a>
+      <a href="#about" class="drawer-link">About</a>
+      <a href="#faq" class="drawer-link">FAQ</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+    </div>
+    <div class="drawer-actions">
+      <a href="tel:+16130000000" class="drawer-phone">(613) 000-0000</a>
+      <a href="#contact" class="btn btn-primary drawer-cta">Get a Free Quote</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         SECTION 2: HERO
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-container">
+        <div class="image-fallback hero-image-fallback" style="height: 100%; width: 100%; border-radius: 0; min-height: auto;">
+          <img src="images/hero.jpg" alt="Professional painter working on the exterior of an Ottawa house" loading="eager" width="1920" height="1080" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.style.display='none'">
+        </div>
+      </div>
+      <div class="hero-overlay"></div>
+      
+      <div class="container" style="z-index: 3; position: relative;">
+        <div class="hero-content">
+          <span class="hero-welcome animate-fade-up">Welcome to Maple City Painting</span>
+          <h1 class="hero-title animate-fade-up delay-1">Professional Painting Services That Exceed Expectations</h1>
+          <div class="hero-actions animate-fade-up delay-2">
+            <a href="#contact" class="btn btn-primary">Request a Free Quote</a>
+            <a href="tel:+16130000000" class="btn btn-outline">
+              <svg class="hero-phone-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+              </svg>
+              (613) 000-0000
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: SCROLLING BRAND/PARTNER STRIP
+         ========================================================================== -->
+    <div class="brand-strip" aria-hidden="true">
+      <div class="brand-strip-track">
+        <!-- List Copy 1 -->
+        <ul class="brand-strip-list">
+          <li class="brand-strip-item">Licensed & Insured</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Ottawa's Trusted Painters</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Residential Painting</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Commercial Painting</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Free Quotes</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">5★ Google Rated</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Ottawa, Ontario</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Interior & Exterior</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Serving Ottawa Since 2015</li>
+          <li class="brand-strip-divider">·</li>
+        </ul>
+        <!-- List Copy 2 for seamless loop -->
+        <ul class="brand-strip-list">
+          <li class="brand-strip-item">Licensed & Insured</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Ottawa's Trusted Painters</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Residential Painting</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Commercial Painting</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Free Quotes</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">5★ Google Rated</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Ottawa, Ontario</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Interior & Exterior</li>
+          <li class="brand-strip-divider">·</li>
+          <li class="brand-strip-item">Serving Ottawa Since 2015</li>
+          <li class="brand-strip-divider">·</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         SECTION 4: ABOUT INTRO
+         ========================================================================== -->
+    <section class="section bg-light" id="about">
+      <div class="container">
+        <div class="about-grid reveal">
+          <div class="about-content">
+            <span class="section-label">Who We Are</span>
+            <h2>Ottawa's Painters. Built on Quality and Trust.</h2>
+            <div class="about-body">
+              <p>Maple City Painting is Ottawa's trusted painting contractor for homes and businesses. We bring precision, clean technique, and genuine care to every project — from a single room to a full commercial repaint.</p>
+              <p>Every job is handled by our professional team — licensed, insured, and committed to a finish that lasts. We don't cut corners and we don't disappear after the job is done.</p>
+            </div>
+            
+            <!-- Trust Row -->
+            <div class="about-trust-row">
+              <span class="about-trust-item">Licensed & Insured</span>
+              <span class="about-trust-item">Free Quotes</span>
+              <span class="about-trust-item">5★ Rated</span>
+              <span class="about-trust-item">Ottawa Based</span>
+            </div>
+
+            <div>
+              <a href="#contact" class="btn btn-primary">Request a Free Quote</a>
+            </div>
+          </div>
+
+          <div class="about-image-wrapper">
+            <div class="image-fallback" style="height: 100%; width: 100%;">
+              <img class="about-image" src="images/about.jpg" alt="Maple City Painting team with professional equipment in Ottawa" loading="lazy" width="600" height="450" onerror="this.style.display='none'">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: SERVICES
+         ========================================================================== -->
+    <section class="section bg-alt" id="services">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">What We Do</span>
+          <h2>Painting Services for Ottawa Homes and Businesses</h2>
+          <p class="section-desc">From a single accent wall to a full commercial building — we handle every project with the same attention to detail.</p>
+        </div>
+
+        <div class="services-grid reveal-stagger">
+          <!-- Card 1: Residential -->
+          <a href="#contact" class="service-card-link" aria-label="Residential Painting Services">
+            <article class="service-card image-card">
+              <div class="image-fallback" style="height: 100%; width: 100%;">
+                <img class="service-card-image" src="images/services-residential.jpg" alt="Residential painting services in Ottawa" loading="lazy" width="588" height="420" onerror="this.style.display='none'">
+              </div>
+              <div class="card-overlay"></div>
+              <h3 class="card-title">Residential Painting</h3>
+              <div class="card-arrow-btn" aria-hidden="true">
+                <svg class="card-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+            </article>
+          </a>
+
+          <!-- Card 2: Commercial -->
+          <a href="#contact" class="service-card-link" aria-label="Commercial Painting Services">
+            <article class="service-card image-card">
+              <div class="image-fallback" style="height: 100%; width: 100%;">
+                <img class="service-card-image" src="images/services-commercial.jpg" alt="Commercial painting services in Ottawa" loading="lazy" width="588" height="420" onerror="this.style.display='none'">
+              </div>
+              <div class="card-overlay"></div>
+              <h3 class="card-title">Commercial Painting</h3>
+              <div class="card-arrow-btn" aria-hidden="true">
+                <svg class="card-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+            </article>
+          </a>
+        </div>
+
+        <div class="section-cta-outer reveal">
+          <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: WHY CHOOSE US
+         ========================================================================== -->
+    <section class="section bg-dark" id="why-us">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Why Maple City</span>
+          <h2>Precision, Quality, and Care on Every Project</h2>
+          <p class="section-desc">We've built our reputation on showing up, doing the work right, and leaving every home and business looking better than we found it.</p>
+        </div>
+
+        <div class="why-grid reveal-stagger">
+          <!-- Item 1 -->
+          <div class="why-card">
+            <div class="icon-circle">
+              <!-- Shield Checked SVG -->
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 11 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Licensed & Insured</h3>
+            <p class="why-card-desc">Fully licensed painting contractor in Ontario. Your home and property are fully protected on every job.</p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="why-card">
+            <div class="icon-circle">
+              <!-- Sparkles SVG -->
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;" aria-hidden="true">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                <path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5.5 5 3Z"/>
+                <path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1 1-2.5Z"/>
+              </svg>
+            </div>
+            <h3>Clean & Tidy</h3>
+            <p class="why-card-desc">We protect your floors, furniture, and fixtures. Everything is covered, taped, and cleaned up before we leave.</p>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="why-card">
+            <div class="icon-circle">
+              <!-- Receipt Tax / Dollar SVG -->
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;" aria-hidden="true">
+                <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1-2-1Z"/>
+                <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/>
+                <path d="M12 6v12"/>
+              </svg>
+            </div>
+            <h3>Honest Pricing</h3>
+            <p class="why-card-desc">You get a detailed written quote before we start. No surprises, no hidden charges, ever.</p>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="why-card">
+            <div class="icon-circle">
+              <!-- Medal SVG -->
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;" aria-hidden="true">
+                <circle cx="12" cy="8" r="7"/>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+              </svg>
+            </div>
+            <h3>Satisfaction Guaranteed</h3>
+            <p class="why-card-desc">We don't consider the job done until you're completely happy with the result.</p>
+          </div>
+        </div>
+
+        <div class="section-cta-outer reveal">
+          <a href="#contact" class="btn btn-primary">Request a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 7: GALLERY
+         ========================================================================== -->
+    <section class="section bg-light" id="gallery">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Our Work</span>
+          <h2>Projects We're Proud Of</h2>
+          <p class="section-desc">Every photo is from a real job in Ottawa. This is the quality you can expect.</p>
+        </div>
+
+        <div class="gallery-grid reveal-stagger">
+          <!-- Gallery Item 1 -->
+          <div class="gallery-item">
+            <div class="image-fallback" style="height: 100%; width: 100%; border-radius: 8px;">
+              <img class="gallery-image" src="images/gallery-1.jpg" alt="Freshly painted modern living room in Nepean Ottawa" loading="lazy" width="400" height="280" onerror="this.style.display='none'">
+            </div>
+          </div>
+          <!-- Gallery Item 2 -->
+          <div class="gallery-item">
+            <div class="image-fallback" style="height: 100%; width: 100%; border-radius: 8px;">
+              <img class="gallery-image" src="images/gallery-2.jpg" alt="Exterior siding repainting for residential home in Kanata Ottawa" loading="lazy" width="400" height="280" onerror="this.style.display='none'">
+            </div>
+          </div>
+          <!-- Gallery Item 3 -->
+          <div class="gallery-item">
+            <div class="image-fallback" style="height: 100%; width: 100%; border-radius: 8px;">
+              <img class="gallery-image" src="images/gallery-3.jpg" alt="Chic kitchen cabinets repainted white in Barrhaven Ottawa" loading="lazy" width="400" height="280" onerror="this.style.display='none'">
+            </div>
+          </div>
+          <!-- Gallery Item 4 -->
+          <div class="gallery-item">
+            <div class="image-fallback" style="height: 100%; width: 100%; border-radius: 8px;">
+              <img class="gallery-image" src="images/gallery-4.jpg" alt="Office corridor interior accent walls in Gloucester Ottawa" loading="lazy" width="400" height="280" onerror="this.style.display='none'">
+            </div>
+          </div>
+          <!-- Gallery Item 5 -->
+          <div class="gallery-item">
+            <div class="image-fallback" style="height: 100%; width: 100%; border-radius: 8px;">
+              <img class="gallery-image" src="images/gallery-5.jpg" alt="Stunning dining room painting and trim finish in Orleans Ottawa" loading="lazy" width="400" height="280" onerror="this.style.display='none'">
+            </div>
+          </div>
+          <!-- Gallery Item 6 -->
+          <div class="gallery-item">
+            <div class="image-fallback" style="height: 100%; width: 100%; border-radius: 8px;">
+              <img class="gallery-image" src="images/gallery-6.jpg" alt="Commercial storefront exterior repainted in downtown Ottawa" loading="lazy" width="400" height="280" onerror="this.style.display='none'">
+            </div>
+          </div>
+        </div>
+
+        <div class="section-cta-outer reveal">
+          <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 8: PROCESS
+         ========================================================================== -->
+    <section class="section bg-alt" id="process">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">How It Works</span>
+          <h2>From Quote to Final Coat — We Handle Everything</h2>
+        </div>
+
+        <div class="process-grid reveal-stagger">
+          <!-- Step 1 -->
+          <div class="process-step">
+            <div class="process-number">1</div>
+            <h3>Free Quote</h3>
+            <p class="process-desc">Call, text, or fill out our form. We visit your property, assess the job, and provide a detailed written quote at no cost.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-step">
+            <div class="process-number">2</div>
+            <h3>We Prepare</h3>
+            <p class="process-desc">We protect all surfaces, tape edges, repair any cracks or holes, and prime where needed. Preparation is everything.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-step">
+            <div class="process-number">3</div>
+            <h3>We Paint</h3>
+            <p class="process-desc">Our team applies every coat with precision — no rushing, no cutting corners. Clean lines, smooth finish, every time.</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-step">
+            <div class="process-number">4</div>
+            <h3>Final Walkthrough</h3>
+            <p class="process-desc">We walk through the completed job with you. If anything isn't perfect, we fix it before we leave. Guaranteed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 9: TESTIMONIALS
+         ========================================================================== -->
+    <section class="section bg-light" id="testimonials">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">What Clients Say</span>
+          <h2>Trusted by Ottawa Homeowners and Businesses</h2>
+        </div>
+
+        <div class="testimonials-grid reveal-stagger">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <!-- Stars -->
+            <div class="stars">
+              <!-- Repeating 5 times -->
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            
+            <!-- Opening Quote Mark -->
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+
+            <p class="testimonial-quote">"Maple City Painting did our entire main floor and it looks absolutely incredible. They were on time every day, kept the place spotless, and the finish is perfect. Will be hiring again for upstairs."</p>
+            
+            <div class="testimonial-meta">
+              <div class="client-info">
+                <span class="client-name">Sarah M.</span>
+                <span class="client-location-service">Barrhaven, Ottawa &middot; Interior Residential</span>
+              </div>
+              <!-- Google Logo SVG -->
+              <svg class="google-logo-svg" viewBox="0 0 24 24" aria-label="Google review rating details">
+                <path fill="#EA4335" d="M12.04 5.06c1.66 0 3.2.57 4.38 1.69l3.27-3.27C17.73 1.64 15.08 1 12.04 1 7.35 1 3.37 3.7 1.39 7.64l3.85 2.99c.92-2.77 3.5-4.57 6.8-4.57z"/>
+                <path fill="#4285F4" d="M23.49 12.27c0-.81-.07-1.59-.2-2.35H12v4.51h6.48c-.29 1.48-1.14 2.73-2.43 3.58l3.79 2.93c2.21-2.03 3.65-5.02 3.65-8.67z"/>
+                <path fill="#FBBC05" d="M5.24 14.65c-.24-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29L1.39 7.08C.5 8.86 0 10.87 0 12.98s.5 4.12 1.39 5.9l3.85-3.23z"/>
+                <path fill="#34A853" d="M12.04 24c3.24 0 5.97-1.07 7.96-2.91l-3.79-2.93c-1.05.71-2.4 1.13-4.17 1.13-3.3 0-5.88-1.8-6.8-4.57H1.39v3.23C3.37 21.82 7.35 24 12.04 24z"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p class="testimonial-quote">"We had our office exterior repainted and the difference is night and day. Professional team, clear communication throughout, and they finished ahead of schedule. Couldn't ask for more."</p>
+            <div class="testimonial-meta">
+              <div class="client-info">
+                <span class="client-name">David K.</span>
+                <span class="client-location-service">Kanata, Ottawa &middot; Commercial Exterior</span>
+              </div>
+              <svg class="google-logo-svg" viewBox="0 0 24 24" aria-label="Google review rating details">
+                <path fill="#EA4335" d="M12.04 5.06c1.66 0 3.2.57 4.38 1.69l3.27-3.27C17.73 1.64 15.08 1 12.04 1 7.35 1 3.37 3.7 1.39 7.64l3.85 2.99c.92-2.77 3.5-4.57 6.8-4.57z"/>
+                <path fill="#4285F4" d="M23.49 12.27c0-.81-.07-1.59-.2-2.35H12v4.51h6.48c-.29 1.48-1.14 2.73-2.43 3.58l3.79 2.93c2.21-2.03 3.65-5.02 3.65-8.67z"/>
+                <path fill="#FBBC05" d="M5.24 14.65c-.24-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29L1.39 7.08C.5 8.86 0 10.87 0 12.98s.5 4.12 1.39 5.9l3.85-3.23z"/>
+                <path fill="#34A853" d="M12.04 24c3.24 0 5.97-1.07 7.96-2.91l-3.79-2.93c-1.05.71-2.4 1.13-4.17 1.13-3.3 0-5.88-1.8-6.8-4.57H1.39v3.23C3.37 21.82 7.35 24 12.04 24z"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p class="testimonial-quote">"From the quote to the final walkthrough, everything was seamless. They painted our kitchen cabinets and trim and it looks brand new. Honest pricing and quality work — highly recommend."</p>
+            <div class="testimonial-meta">
+              <div class="client-info">
+                <span class="client-name">Linda T.</span>
+                <span class="client-location-service">Nepean, Ottawa &middot; Interior Residential</span>
+              </div>
+              <svg class="google-logo-svg" viewBox="0 0 24 24" aria-label="Google review rating details">
+                <path fill="#EA4335" d="M12.04 5.06c1.66 0 3.2.57 4.38 1.69l3.27-3.27C17.73 1.64 15.08 1 12.04 1 7.35 1 3.37 3.7 1.39 7.64l3.85 2.99c.92-2.77 3.5-4.57 6.8-4.57z"/>
+                <path fill="#4285F4" d="M23.49 12.27c0-.81-.07-1.59-.2-2.35H12v4.51h6.48c-.29 1.48-1.14 2.73-2.43 3.58l3.79 2.93c2.21-2.03 3.65-5.02 3.65-8.67z"/>
+                <path fill="#FBBC05" d="M5.24 14.65c-.24-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29L1.39 7.08C.5 8.86 0 10.87 0 12.98s.5 4.12 1.39 5.9l3.85-3.23z"/>
+                <path fill="#34A853" d="M12.04 24c3.24 0 5.97-1.07 7.96-2.91l-3.79-2.93c-1.05.71-2.4 1.13-4.17 1.13-3.3 0-5.88-1.8-6.8-4.57H1.39v3.23C3.37 21.82 7.35 24 12.04 24z"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-cta-outer reveal">
+          <a href="#contact" class="btn btn-primary">Join Our Happy Ottawa Clients</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 10: SERVICE AREAS
+         ========================================================================== -->
+    <section class="section bg-alt" id="service-areas">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Where We Work</span>
+          <h2>Serving Ottawa and Surrounding Areas</h2>
+        </div>
+
+        <div class="areas-grid reveal">
+          <div class="areas-pills">
+            <span class="area-pill">Ottawa</span>
+            <span class="area-pill">Barrhaven</span>
+            <span class="area-pill">Kanata</span>
+            <span class="area-pill">Nepean</span>
+            <span class="area-pill">Gloucester</span>
+            <span class="area-pill">Orleans</span>
+            <span class="area-pill">Stittsville</span>
+            <span class="area-pill">Manotick</span>
+            <span class="area-pill">Richmond</span>
+            <span class="area-pill">Carleton Place</span>
+            <span class="area-pill">Smiths Falls</span>
+            <span class="area-pill">Kemptville</span>
+          </div>
+
+          <div class="areas-copy">
+            <p>"Maple City Painting serves Ottawa and the surrounding region. Whether you're in Barrhaven, Kanata, Orleans, or anywhere in between — we come to you for a free on-site quote and handle the job from start to finish."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 11: FAQ
+         ========================================================================== -->
+    <section class="section bg-light" id="faq">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">FAQ</span>
+          <h2>Common Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you provide free quotes?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div class="faq-answer">
+                Yes, always. We visit your property, assess the scope of work, and provide a detailed written quote at no cost or obligation.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How long does a typical paint job take?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div class="faq-answer">
+                A standard interior room takes one day. A full house interior typically takes 3–5 days depending on size. We'll give you a clear timeline with your quote.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do I need to move my furniture?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div class="faq-answer">
+                We can help move smaller items and will protect all furniture with drop cloths. For large pieces, we ask that you clear the space as much as possible before we arrive.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are you licensed and insured?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div class="faq-answer">
+                Yes. Maple City Painting is fully licensed and insured in Ontario. You're protected from start to finish.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What paint brands do you use?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrapper">
+              <div class="faq-answer">
+                We use premium brands including Sherwin-Williams and Benjamin Moore. We can also work with paint you supply if you have a preference.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 12: CONTACT
+         ========================================================================== -->
+    <section class="section bg-dark" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left Content -->
+          <div class="contact-info reveal">
+            <span class="section-label">Get in Touch</span>
+            <h2 style="color: var(--color-white);">Request Your Free Quote</h2>
+            <p class="section-desc" style="color: rgba(255,255,255,0.7); margin-bottom: var(--space-24);">We respond to all quote requests within 2 hours during business hours. Same-day response for urgent jobs.</p>
+            
+            <!-- Click-to-call red block -->
+            <a href="tel:+16130000000" class="contact-phone-link" aria-label="Call Maple City Painting">
+              <svg class="hero-phone-icon" viewBox="0 0 24 24" style="width: 28px; height: 28px; margin-right: var(--space-12);" aria-hidden="true">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+              </svg>
+              (613) 000-0000
+            </a>
+
+            <ul class="contact-details">
+              <li class="contact-detail-item">
+                <span class="contact-detail-label"><strong>Email:</strong> <a href="mailto:info@maplecitypainting.ca">info@maplecitypainting.ca</a></span>
+              </li>
+              <li class="contact-detail-item">
+                <span class="contact-detail-label"><strong>Hours:</strong> Mon&ndash;Sat 7:00 AM &ndash; 6:00 PM</span>
+              </li>
+              <li class="contact-detail-item">
+                <span class="contact-detail-label"><strong>Areas:</strong> Ottawa + surrounding region</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right white card form -->
+          <div class="contact-card reveal">
+            <!-- Form Success State (initially hidden) -->
+            <div class="success-screen" id="success-screen">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 48px; height: 48px; margin: 0 auto;">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="16 12 12 8 8 12"/>
+                <line x1="12" y1="16" x2="12" y2="8"/>
+              </svg>
+              <h3 class="success-title">Thanks! We'll be in touch within 2 hours.</h3>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <!-- Name -->
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name *</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required>
+              </div>
+
+              <!-- Phone -->
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="(613) 555-0199" required>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" required>
+              </div>
+
+              <!-- Service Dropdown -->
+              <div class="form-group">
+                <label for="service" class="form-label">Service Type *</label>
+                <select id="service" name="service" class="form-control" required>
+                  <option value="" disabled selected>Select a Service</option>
+                  <option value="Residential Interior">Residential Interior</option>
+                  <option value="Residential Exterior">Residential Exterior</option>
+                  <option value="Commercial Interior">Commercial Interior</option>
+                  <option value="Commercial Exterior">Commercial Exterior</option>
+                  <option value="Cabinet Painting">Cabinet Painting</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <!-- Details Textarea -->
+              <div class="form-group">
+                <label for="details" class="form-label">Project Details</label>
+                <textarea id="details" name="details" class="form-control" placeholder="Tell us about your project, including rooms, size, approximate timing..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">Send My Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 13: FINAL CTA
+         ========================================================================== -->
+    <section class="section final-cta-section" id="final-cta">
+      <div class="final-cta-container container reveal">
+        <h2>Ready to Transform Your Space?</h2>
+        <p>Get a free on-site quote from Ottawa's trusted painting contractors. No pressure, no obligation.</p>
+        <div>
+          <a href="#contact" class="btn btn-primary">Request a Free Quote</a>
+        </div>
+        <span class="final-cta-phone-sub">Or call us at <a href="tel:+16130000000">(613) 000-0000</a></span>
+        
+        <!-- Peak-End Tagline -->
+        <span class="peak-end-tagline">"Ottawa's most trusted painters — because the right coat changes everything."</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       SECTION 14: FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <div class="footer-logo-row">
+            <div class="image-fallback" style="height: 48px; width: 130px; border-radius: 99px; min-height: auto;">
+              <img class="footer-logo-image" src="images/logo.png" alt="Maple City Painting Logo" width="130" height="48" onerror="this.style.display='none'">
+            </div>
+          </div>
+          <p class="footer-tagline">Professional painting for Ottawa homes and businesses.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links column -->
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact info column -->
+        <div>
+          <h3>Contact Info</h3>
+          <ul class="footer-contact-list">
+            <li>Phone: <a href="tel:+16130000000">(613) 000-0000</a></li>
+            <li>Email: <a href="mailto:info@maplecitypainting.ca">info@maplecitypainting.ca</a></li>
+            <li>Mon&ndash;Sat 7:00 AM &ndash; 6:00 PM</li>
+            <li>Ottawa, Ontario, Canada</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Peak-End Closing tag line -->
+      <div class="footer-peak-end-block">
+        <span class="footer-peak-end-text">"Trusted by Ottawa homeowners and businesses for quality results every time."</span>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 Maple City Painting. All rights reserved.</span>
+        <span>Website by Klova Digital</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
